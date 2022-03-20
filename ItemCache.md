@@ -1,20 +1,20 @@
-ItemCache:Cache
-
-ItemCache:Load
-
-ItemCache:OnCache
-
-ItemCache:OnLoad
-
-ItemCache:GetItemInfo
-
-ItemCache:DoesItemExistByID
-
-ItemCache:Item
-Alias: ItemCache:Get
-
-ItemCache:FormatSearchText
-
-ItemCache:Filter
-
-ItemCache:All
+ItemCache:Cache(items)  
+  
+ItemCache:Load(items)  
+  
+ItemCache:OnCache(items, callback[, arg, ...])  
+  
+ItemCache:OnLoad(items, callback[, arg, ...])  
+  
+ItemCache:GetItemInfo(itemData)  
+  
+ItemCache:DoesItemExistByID(id)  
+  
+ItemCache:Item(itemData)  
+Alias: Get  
+  
+ItemCache:FormatSearchText(text)  
+  
+ItemCache:Filter(func)  
+  
+ItemCache:All()  
