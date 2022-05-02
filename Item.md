@@ -48,8 +48,10 @@ Item:GetLink()
 Item:GetNameLink()  
   
 Item:GetTexture()  
+Alias: GetIcon  
   
 Item:GetNameLinkTexture()  
+Alias: GetNameLinkIcon  
   
 Item:GetType()  
   
