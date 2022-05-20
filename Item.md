@@ -60,6 +60,12 @@ Item:GetSubType()
 Item:GetTypeSubType()  
   
 Item:GetQuality()  
+
+Item:GetLevel()  
+
+Item:GetMinLevel()  
+
+Item:GetDetailedLevelInfo()  
   
 Item:GetSellPrice()  
 Alias: GetVendorPrice  
