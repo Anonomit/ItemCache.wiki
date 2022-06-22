@@ -6,6 +6,7 @@ Item:GetID()
 Alias: GetId  
   
 Item:GetSuffix()  
+Item:HasSuffix()  
   
 Item:GetIDSuffix()  
 Alias: GetIdSuffix  
