@@ -27,6 +27,9 @@ Item:GetInfo()
   
 Item:GetInfoPacked()  
   
+Item:GetInfoInstant()  
+  
+Item:IsUsable()  
 Item:IsUsableBy()  
   
 Item:GetSkillRequired(skill[, level])  
