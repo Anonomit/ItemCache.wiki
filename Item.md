@@ -24,10 +24,10 @@ Item:IsCached()
 Item:Cache()  
   
 Item:GetInfo()  
-  
 Item:GetInfoPacked()  
   
 Item:GetInfoInstant()  
+Item:GetInfoInstantPacked()  
   
 Item:IsUsable()  
 Item:IsUsableBy()  
