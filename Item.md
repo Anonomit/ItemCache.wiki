@@ -8,8 +8,16 @@ Alias: GetId
 Item:GetSuffix()  
 Item:HasSuffix()  
   
+Item:GetUniqueID()  
+Alias: GetUniqueId  
+Item:HasUniqueID()  
+Alias: HasUniqueId  
+  
 Item:GetIDSuffix()  
 Alias: GetIdSuffix  
+  
+Item:GetIDSuffixUniqueID()  
+Alias: GetIdSuffixUniqueId  
   
 Item:GetString()  
   
@@ -44,6 +52,8 @@ Item:StartsQuest()
 Item:GetSearchName()  
   
 Item:Matches(query)  
+  
+Item:GetLinkUncached()  
   
 Item:GetName()  
   
