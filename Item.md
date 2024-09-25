@@ -44,6 +44,7 @@ Item:GetSkillRequired(skill[, level])
 Item:RequiresCooking([level])  
 Item:RequiresFirstAid([level])  
 Item:RequiresFishing([level])  
+Item:RequiresArchaeology([level])  
   
 Item:IsUnique()  
   
